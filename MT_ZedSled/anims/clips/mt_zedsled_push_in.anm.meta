@@ -1,0 +1,14 @@
+MetaFileClass {
+ Name "{5C5A821C70F2534D}AMTMods/MT_ZedSled/anims/clips/mt_zedsled_push_in.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourceFile "mt_zedsled_push_in.txa"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass LINUX : PC {
+  }
+ }
+}

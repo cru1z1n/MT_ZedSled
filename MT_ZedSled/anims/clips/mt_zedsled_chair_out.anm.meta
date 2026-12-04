@@ -1,0 +1,14 @@
+MetaFileClass {
+ Name "{FAED6122E9215A66}AMTMods/MT_ZedSled/anims/clips/mt_zedsled_chair_out.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourceFile "mt_zedsled_chair_out.txa"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass LINUX : PC {
+  }
+ }
+}

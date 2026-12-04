@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<modded_inputs>
+    <inputs>
+        <actions>
+            <input name="UAMTZedSledCaptureFire" loc="Fire capture harpoon" visible="true"/>
+        </actions>
+        <sorting name="MTZedSled" loc="Zed Sled">
+            <input name="UAMTZedSledCaptureFire"/>
+        </sorting>
+    </inputs>
+    <preset>
+        <input name="UAMTZedSledCaptureFire"><btn name="kR"/></input>
+    </preset>
+</modded_inputs>

@@ -1,0 +1,14 @@
+MetaFileClass {
+ Name "{D69E1FF816961E0A}AMTMods/MT_ZedSled/anims/clips/mt_zedsled_bait_seat.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourceFile "mt_zedsled_bait_seat.txa"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass LINUX : PC {
+  }
+ }
+}

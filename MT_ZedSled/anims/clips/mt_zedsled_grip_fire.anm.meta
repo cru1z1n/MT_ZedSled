@@ -1,0 +1,14 @@
+MetaFileClass {
+ Name "{C2B1566506FAC0F6}AMTMods/MT_ZedSled/anims/clips/mt_zedsled_grip_fire.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourceFile "mt_zedsled_grip_fire.txa"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass LINUX : PC {
+  }
+ }
+}

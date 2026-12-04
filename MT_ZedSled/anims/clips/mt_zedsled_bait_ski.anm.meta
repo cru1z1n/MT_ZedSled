@@ -1,0 +1,14 @@
+MetaFileClass {
+ Name "{2E8465EF873C0D34}AMTMods/MT_ZedSled/anims/clips/mt_zedsled_bait_ski.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourceFile "mt_zedsled_bait_ski.txa"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass LINUX : PC {
+  }
+ }
+}

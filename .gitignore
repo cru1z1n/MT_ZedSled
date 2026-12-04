@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.biprivatekey
+*.pbo
+*.bisign
+*.log
+*.RPT
+/outputs/*
+!/outputs/MT_ZedSled/
+/outputs/MT_ZedSled/*
+!/outputs/MT_ZedSled/art-source/
+/MT_ZedSled/anims/player_main/

@@ -1,0 +1,14 @@
+MetaFileClass {
+ Name "{6B37859D661F5C10}AMTMods/MT_ZedSled/anims/clips/mt_zedsled_ski_hop.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourceFile "mt_zedsled_ski_hop.txa"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass LINUX : PC {
+  }
+ }
+}

@@ -1,0 +1,14 @@
+MetaFileClass {
+ Name "{D4A7E153B8CA56AB}AMTMods/MT_ZedSled/anims/clips/mt_zedsled_push_walk.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourceFile "mt_zedsled_push_walk.txa"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass LINUX : PC {
+  }
+ }
+}

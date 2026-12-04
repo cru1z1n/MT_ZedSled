@@ -1,0 +1,14 @@
+MetaFileClass {
+ Name "{E44090EB8DD7D511}AMTMods/MT_ZedSled/anims/clips/mt_zedsled_grip_winch.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourceFile "mt_zedsled_grip_winch.txa"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass LINUX : PC {
+  }
+ }
+}

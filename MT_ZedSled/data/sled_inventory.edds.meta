@@ -1,0 +1,12 @@
+MetaFileClass {
+ Name "{89BC7D6487632DE1}AMTMods/MT_ZedSled/data/sled_inventory.tga"
+ Configurations {
+  TGAResourceClass PC {
+   SourceFile "sled_inventory.tga"
+   Conversion DXTCompression
+  }
+  TGAResourceClass XBOX_ONE : PC {}
+  TGAResourceClass PS4 : PC {}
+  TGAResourceClass LINUX : PC {}
+ }
+}

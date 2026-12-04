@@ -1,0 +1,14 @@
+MetaFileClass {
+ Name "{DBB6885E685E54DD}AMTMods/MT_ZedSled/anims/clips/mt_zedsled_capture_reel_out.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourceFile "mt_zedsled_capture_reel_out.txa"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass LINUX : PC {
+  }
+ }
+}

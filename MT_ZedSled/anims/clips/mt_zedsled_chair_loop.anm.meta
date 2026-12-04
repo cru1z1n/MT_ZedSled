@@ -1,0 +1,14 @@
+MetaFileClass {
+ Name "{2A09D72B1CCF5E91}AMTMods/MT_ZedSled/anims/clips/mt_zedsled_chair_loop.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourceFile "mt_zedsled_chair_loop.txa"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass LINUX : PC {
+  }
+ }
+}
